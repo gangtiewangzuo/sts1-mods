@@ -1,0 +1,142 @@
+{
+  "CardEnchant:FieldOfManSizedHoles": {
+    "NAME": "Field of Man-Sized Holes",
+    "DESCRIPTIONS": [
+      "A hole exactly the size of a person lies in the ground before you. Its edges are smooth, as if inviting you in.",
+      "You resist the urge and remove two cards from your deck. Yet an odd compulsion clings to you - you gain a Normality.",
+      "You squeeze into the hole, stretched and folded until you fit perfectly. One card becomes a Perfect Fit."
+    ],
+    "OPTIONS": [
+      "Resist: Remove 2 cards and gain a Normality",
+      "Enter your hole: Enchant a card with Perfect Fit 1",
+      "",
+      "Locked: Fewer than 2 removable cards",
+      "Locked: No enchantable cards"
+    ]
+  },
+  "CardEnchant:GraveOfTheForgotten": {
+    "NAME": "Grave of the Forgotten",
+    "DESCRIPTIONS": [
+      "Blue soulfire flickers on a forgotten gravestone. A whisper urges you to choose.",
+      "You make the grave face the truth. A Decay infects your deck, while an Exhaust card loses its Exhaust - it gains Soul's Power.",
+      "You accept the Forgotten Soul. Whenever you Exhaust a card, it will strike back for you."
+    ],
+    "OPTIONS": [
+      "Let it face the truth: Add a Decay and enchant an Exhaust card with Soul's Power 1",
+      "Accept the Forgotten Soul: Obtain the Forgotten Soul relic",
+      "Locked: No Exhaust cards",
+      ""
+    ]
+  },
+  "CardEnchant:SapphireSeed": {
+    "NAME": "Sapphire Seed",
+    "DESCRIPTIONS": [
+      "You find a faintly glowing sapphire seed. It looks edible - or plantable.",
+      "You eat the seed. Warmth spreads through you, healing your wounds and strengthening one card.",
+      "You plant the seed in your deck. It takes root and pours the power of Sown into one card."
+    ],
+    "OPTIONS": [
+      "Eat: Heal 9 HP and upgrade 1 card",
+      "Plant: Enchant a card with Sown 1",
+      "",
+      "Locked: No upgradable cards",
+      "Locked: No enchantable cards"
+    ]
+  },
+  "CardEnchant:SelfHelpBook": {
+    "NAME": "Self-Help Book",
+    "DESCRIPTIONS": [
+      "A self-help book lies open before you. The cover reads: 'Read it and become a better you.'",
+      "You check the back cover and find a blade drawn on it. You enchant an Attack: Sharp 2.",
+      "You skim a passage about adapting to any situation. You enchant a Skill: Nimble 2.",
+      "You read the whole book in one sitting and feel lighter. You enchant a Power: Swift 2.",
+      "You flip through the entire book and find nothing useful. You leave."
+    ],
+    "OPTIONS": [
+      "Read the back cover: Enchant an Attack with Sharp 2",
+      "Skim a passage: Enchant a Skill with Nimble 2",
+      "Read the entire book: Enchant a Power with Swift 2",
+      "Leave",
+      "Locked: No enchantable Attacks",
+      "Locked: No enchantable Skills",
+      "Locked: No enchantable Powers"
+    ]
+  },
+  "CardEnchant:SpiralingWhirlpool": {
+    "NAME": "Spiraling Whirlpool",
+    "DESCRIPTIONS": [
+      "The water before you spins into a glowing whirlpool. Staring into it pulls your mind inward.",
+      "You gaze into the whirlpool until the world spins. A Basic card gains the power of Spiral.",
+      "You drink from the whirlpool and your wounds close swiftly."
+    ],
+    "OPTIONS": [
+      "Observe: Enchant a Basic Strike or Defend with Spiral 1",
+      "Drink: Heal 33% of your Max HP",
+      "",
+      "Locked: No enchantable Basic Strike or Defend"
+    ]
+  },
+  "CardEnchant:StoneOfAllTime": {
+    "NAME": "Stone of All Time",
+    "DESCRIPTIONS": [
+      "A massive round stone rests on a platform. It seems to wait for someone to lift it - or push it.",
+      "You drink the potion, then hoist the stone overhead. You feel stronger.",
+      "You grit your teeth and push with all your might. It hurts, but Vigorous power flows into one Attack."
+    ],
+    "OPTIONS": [
+      "Lift: Lose a random potion and gain 10 Max HP",
+      "Push: Lose 6 HP and enchant an Attack with Vigorous 8",
+      "",
+      "Locked: No potions",
+      "Locked: No enchantable Attacks"
+    ]
+  },
+  "CardEnchant:Symbiote": {
+    "NAME": "Symbiote",
+    "DESCRIPTIONS": [
+      "A writhing symbiote creeps out from a crack in the wall, eager to merge with your deck.",
+      "You reach out and let the symbiote crawl onto an Attack. Corrupted power spreads across it.",
+      "You burn the symbiote away. In the flames, one card twists into a new form."
+    ],
+    "OPTIONS": [
+      "Approach: Enchant an Attack with Corrupted 1",
+      "Kill with fire: Choose a card to transform",
+      "",
+      "Locked: No enchantable Attacks",
+      "Locked: No transformable cards"
+    ]
+  },
+  "CardEnchant:WaterloggedScriptorium": {
+    "NAME": "Waterlogged Scriptorium",
+    "DESCRIPTIONS": [
+      "A flooded scriptorium. Floating ink and quills keep writing on their own.",
+      "You write a line in blood ink. Vitality surges through you: +6 Max HP.",
+      "You pay the tentacle quill 55 Gold and it inscribes Steady onto one card.",
+      "You buy the prickly sponge for 99 Gold and press Steady onto two cards."
+    ],
+    "OPTIONS": [
+      "Bloody Ink: Gain 6 Max HP",
+      "Tentacle Quill: Pay 55 Gold to enchant a card with Steady 1",
+      "Prickly Sponge: Pay 99 Gold to enchant 2 cards with Steady 1",
+      "",
+      "Locked: Requires 55 Gold",
+      "Locked: Requires 99 Gold",
+      "Locked: No enchantable cards",
+      "Locked: Fewer than 2 enchantable cards"
+    ]
+  },
+  "CardEnchant:WoodCarvings": {
+    "NAME": "Wood Carvings",
+    "DESCRIPTIONS": [
+      "A wooden carving stands before you, showing a bird, a snake and a ring. You sense power within.",
+      "You choose the snake. One card gains the enchantment Slither.",
+      "You find no pattern that suits you and walk away."
+    ],
+    "OPTIONS": [
+      "Snake: Enchant a card with Slither 1",
+      "Leave",
+      "",
+      "Locked: No enchantable cards"
+    ]
+  }
+}

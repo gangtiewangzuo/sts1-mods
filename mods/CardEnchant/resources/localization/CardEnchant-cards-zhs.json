@@ -1,0 +1,31 @@
+{
+  "CardEnchant:BladeOfInk": {
+    "NAME": "墨之刃",
+    "DESCRIPTION": "添加 !M! 张「小刀」到你的手牌。 NL 这些「小刀」会被附魔：墨影 1。"
+  },
+  "CardEnchant:Break": {
+    "NAME": "破击",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 给予 !M! 层 易伤 。"
+  },
+  "CardEnchant:Suppress": {
+    "NAME": "压制",
+    "DESCRIPTION": "固有 。 NL 造成 !D! 点伤害。 NL 给予 !M! 层 虚弱 。"
+  },
+  "CardEnchant:Quadcast": {
+    "NAME": "四重释放",
+    "DESCRIPTION": "激发 你最右侧的充能球 !M! 次。"
+  },
+  "CardEnchant:Cataclysm": {
+    "NAME": "浩劫",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害 !M! 次。 NL 进入 愤怒 。"
+  },
+  "CardEnchant:Serenity": {
+    "NAME": "宁静",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 获得 1 层 休闲 。 NL 进入 平静 。",
+    "UPGRADE_DESCRIPTION": " 保留 。 NL 获得 !B! 点 格挡 。 NL 获得 1 层 休闲 。 NL 进入 平静 。"
+  },
+  "CardEnchant:Maul": {
+    "NAME": "撕咬",
+    "DESCRIPTION": "造成 !D! 点伤害两次。 NL 在这场战斗中，所有「撕咬」牌的伤害增加 !M! 。"
+  }
+}

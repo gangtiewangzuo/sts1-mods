@@ -1,0 +1,8 @@
+{
+  "CardEnchant:Restful": {
+    "NAME": "Restful",
+    "DESCRIPTIONS": [
+      "Until your next turn, while in Calm, you take 25% less damage (minimum 1)."
+    ]
+  }
+}

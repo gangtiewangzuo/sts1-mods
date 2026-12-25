@@ -1,0 +1,16 @@
+{
+  "Sts2Port:PotionShapedRock": {
+    "NAME": "Potion-Shaped Rock",
+    "DESCRIPTIONS": [
+      "Deal ",
+      " damage."
+    ]
+  },
+  "Sts2Port:Ambergris": {
+    "NAME": "Ambergris",
+    "DESCRIPTIONS": [
+      "Heal for ",
+      "% of your Max HP. If used in combat, take an extra turn."
+    ]
+  }
+}

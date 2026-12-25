@@ -1,0 +1,16 @@
+{
+  "Sts2Port:PotionShapedRock": {
+    "NAME": "药水形状的石头",
+    "DESCRIPTIONS": [
+      "造成 ",
+      " 点伤害。"
+    ]
+  },
+  "Sts2Port:Ambergris": {
+    "NAME": "龙涎香",
+    "DESCRIPTIONS": [
+      "回复最大生命值的 ",
+      "% 的生命值。在战斗中使用时，额外进行一个回合。"
+    ]
+  }
+}

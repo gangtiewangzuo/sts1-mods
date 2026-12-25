@@ -1,0 +1,7 @@
+*.jar
+!tools/ecj.jar
+build/
+__pycache__/
+*.class
+*.log
+dist/

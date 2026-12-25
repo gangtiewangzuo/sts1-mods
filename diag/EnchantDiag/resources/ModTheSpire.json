@@ -1,0 +1,11 @@
+{
+  "modid": "EnchantDiag",
+  "name": "EnchantDiag",
+  "author_list": ["test"],
+  "description": "temporary diagnostic",
+  "version": "1.0.0",
+  "sts_version": "12-18-2022",
+  "mts_version": "3.30.0",
+  "dependencies": ["basemod", "CardEnchant"],
+  "update_json": ""
+}

@@ -1,0 +1,10 @@
+{
+  "Sts2Port:Glass": {
+    "NAME": "Glass",
+    "DESCRIPTION": [
+      "Passive: At the end of turn, deal ",
+      " damage to ALL enemies, then reduce this value by 1. Evoke: Deal ",
+      " damage to ALL enemies."
+    ]
+  }
+}

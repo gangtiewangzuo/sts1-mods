@@ -1,0 +1,347 @@
+{
+  "Sts2Port:Plating": {
+    "NAME": "Plating",
+    "DESCRIPTIONS": [
+      "At the end of your turn, gain #b",
+      " #yBlock. #yPlating loses #b1 stack at the start of your turn."
+    ]
+  },
+  "Sts2Port:Aggression": {
+    "NAME": "Aggression",
+    "DESCRIPTIONS": [
+      "At the start of your turn, put a random Attack from your discard pile into your hand and Upgrade it."
+    ]
+  },
+  "Sts2Port:Vicious": {
+    "NAME": "Vicious",
+    "DESCRIPTIONS": [
+      "Whenever you apply #yVulnerable, draw #b",
+      " card(s)."
+    ]
+  },
+  "Sts2Port:Colossus": {
+    "NAME": "Colossus",
+    "DESCRIPTIONS": [
+      "This turn, enemies with #yVulnerable deal #b50% less damage to you."
+    ]
+  },
+  "Sts2Port:CrimsonMantle": {
+    "NAME": "Crimson Mantle",
+    "DESCRIPTIONS": [
+      "At the start of your turn, lose #b1 HP and gain #b",
+      " #yBlock."
+    ]
+  },
+  "Sts2Port:Cruelty": {
+    "NAME": "Cruelty",
+    "DESCRIPTIONS": [
+      "Enemies with #yVulnerable take #b",
+      "% more damage."
+    ]
+  },
+  "Sts2Port:Hellraiser": {
+    "NAME": "Hellraiser",
+    "DESCRIPTIONS": [
+      "Whenever you draw a card with Strike in its name, play it against a random enemy."
+    ]
+  },
+  "Sts2Port:Inferno": {
+    "NAME": "Inferno",
+    "DESCRIPTIONS": [
+      "At the start of your turn, lose #b1 HP. Whenever you lose HP during your turn, deal #b",
+      " damage to ALL enemies."
+    ]
+  },
+  "Sts2Port:Juggling": {
+    "NAME": "Juggling",
+    "DESCRIPTIONS": [
+      "The third #yAttack you play each turn is copied into your #yhand."
+    ]
+  },
+  "Sts2Port:OneTwoPunch": {
+    "NAME": "One-Two Punch",
+    "DESCRIPTIONS": [
+      "This turn, your next #b",
+      " #yAttack(s) are played an extra time."
+    ]
+  },
+  "Sts2Port:Pyre": {
+    "NAME": "Pyre",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain #b",
+      " Energy."
+    ]
+  },
+  "Sts2Port:Stampede": {
+    "NAME": "Stampede",
+    "DESCRIPTIONS": [
+      "At the end of your turn, play #b",
+      " random #yAttack(s) from your #yhand against random enemies."
+    ]
+  },
+  "Sts2Port:Unmovable": {
+    "NAME": "Unmovable",
+    "DESCRIPTIONS": [
+      "Double the first #yBlock you gain from a card each turn."
+    ]
+  },
+  "Sts2Port:Accelerant": {
+    "NAME": "Accelerant",
+    "DESCRIPTIONS": [
+      "#yPoison is triggered #b",
+      " additional time(s)."
+    ]
+  },
+  "Sts2Port:CorrosiveWave": {
+    "NAME": "Corrosive Wave",
+    "DESCRIPTIONS": [
+      "After playing this card, whenever you draw a card this turn, apply #b",
+      " #yPoison to ALL enemies."
+    ]
+  },
+  "Sts2Port:FanOfKnives": {
+    "NAME": "Fan of Knives",
+    "DESCRIPTIONS": [
+      "#yShivs now attack ALL enemies."
+    ]
+  },
+  "Sts2Port:MasterPlanner": {
+    "NAME": "Master Planner",
+    "DESCRIPTIONS": [
+      "Whenever you play a #ySkill, it gains #ySly."
+    ]
+  },
+  "Sts2Port:PhantomBlades": {
+    "NAME": "Phantom Blades",
+    "DESCRIPTIONS": [
+      "#yShivs gain #yRetain. The first #yShiv you play each turn deals #b",
+      " additional damage."
+    ]
+  },
+  "Sts2Port:SerpentForm": {
+    "NAME": "Serpent Form",
+    "DESCRIPTIONS": [
+      "Whenever you play a card, deal #b",
+      " damage to a random enemy."
+    ]
+  },
+  "Sts2Port:Shadowmeld": {
+    "NAME": "Shadowmeld",
+    "DESCRIPTIONS": [
+      "#yBlock gained this turn is doubled."
+    ]
+  },
+  "Sts2Port:Speedster": {
+    "NAME": "Speedster",
+    "DESCRIPTIONS": [
+      "Whenever you draw a card during your turn, deal #b",
+      " damage to ALL enemies."
+    ]
+  },
+  "Sts2Port:Strangle": {
+    "NAME": "Strangle",
+    "DESCRIPTIONS": [
+      "This turn, whenever you play a card, that enemy loses #b",
+      " HP."
+    ]
+  },
+  "Sts2Port:TheHunt": {
+    "NAME": "The Hunt",
+    "DESCRIPTIONS": [
+      "Fatal enemy defeated: gained an extra card reward."
+    ]
+  },
+  "Sts2Port:Tracking": {
+    "NAME": "Tracking",
+    "DESCRIPTIONS": [
+      "Enemies with #yWeak take #b",
+      "% more attack damage."
+    ]
+  },
+  "Sts2Port:FreeSkill": {
+    "NAME": "Free Skill",
+    "DESCRIPTIONS": [
+      "Your next #ySkill costs #b0 ."
+    ]
+  },
+  "Sts2Port:FreePower": {
+    "NAME": "Free Power",
+    "DESCRIPTIONS": [
+      "Your next #yPower costs #b0 ."
+    ]
+  },
+  "Sts2Port:ConsumingShadow": {
+    "NAME": "Consuming Shadow",
+    "DESCRIPTIONS": [
+      "At the end of your turn, Evoke your leftmost Orb #b",
+      " time(s)."
+    ]
+  },
+  "Sts2Port:Coolant": {
+    "NAME": "Coolant",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain #b",
+      " #yBlock for each unique Orb you have."
+    ]
+  },
+  "Sts2Port:Feral": {
+    "NAME": "Feral",
+    "DESCRIPTIONS": [
+      "The first #b",
+      " 0-cost #yAttack(s) you play each turn are returned to your #yhand."
+    ]
+  },
+  "Sts2Port:TempFocus": {
+    "NAME": "Temporary Focus",
+    "DESCRIPTIONS": [
+      "Gain #b",
+      " #yFocus this turn."
+    ]
+  },
+  "Sts2Port:Hailstorm": {
+    "NAME": "Hailstorm",
+    "DESCRIPTIONS": [
+      "At the end of your turn, if you have a #yFrost Orb, deal #b",
+      " damage to ALL enemies."
+    ]
+  },
+  "Sts2Port:Iteration": {
+    "NAME": "Iteration",
+    "DESCRIPTIONS": [
+      "The first time you draw a Status each turn, draw #b",
+      " card(s)."
+    ]
+  },
+  "Sts2Port:LightningRod": {
+    "NAME": "Lightning Rod",
+    "DESCRIPTIONS": [
+      "At the start of your next #b",
+      " turn(s), Channel #b1 #yLightning."
+    ]
+  },
+  "Sts2Port:SignalBoost": {
+    "NAME": "Signal Boost",
+    "DESCRIPTIONS": [
+      "Your next #yPower is played an extra time."
+    ]
+  },
+  "Sts2Port:Smokestack": {
+    "NAME": "Smokestack",
+    "DESCRIPTIONS": [
+      "Whenever you generate a Status, deal #b",
+      " damage to ALL enemies."
+    ]
+  },
+  "Sts2Port:Spinner": {
+    "NAME": "Spinner",
+    "DESCRIPTIONS": [
+      "At the start of your turn, Channel #b1 #yGlass."
+    ]
+  },
+  "Sts2Port:Subroutine": {
+    "NAME": "Subroutine",
+    "DESCRIPTIONS": [
+      "Whenever you play a #yPower, gain #b",
+      " Energy."
+    ]
+  },
+  "Sts2Port:Thunder": {
+    "NAME": "Thunder",
+    "DESCRIPTIONS": [
+      "Whenever you Evoke #yLightning, deal #b",
+      " damage to the enemies hit."
+    ]
+  },
+  "Sts2Port:TrashToTreasure": {
+    "NAME": "Trash to Treasure",
+    "DESCRIPTIONS": [
+      "Whenever you generate a Status, Channel a random Orb."
+    ]
+  },
+  "Sts2Port:Automation": {
+    "NAME": "Automation",
+    "DESCRIPTIONS": [
+      "Every #b10 cards you draw, gain #b",
+      " Energy."
+    ]
+  },
+  "Sts2Port:Calamity": {
+    "NAME": "Calamity",
+    "DESCRIPTIONS": [
+      "Whenever you play an #yAttack, add a random #yAttack into your #yhand."
+    ]
+  },
+  "Sts2Port:Entropy": {
+    "NAME": "Entropy",
+    "DESCRIPTIONS": [
+      "At the start of your turn, Transform #b",
+      " card(s) in your #yhand."
+    ]
+  },
+  "Sts2Port:Fasten": {
+    "NAME": "Fasten",
+    "DESCRIPTIONS": [
+      "Defend cards gain #b",
+      " additional #yBlock."
+    ]
+  },
+  "Sts2Port:Nostalgia": {
+    "NAME": "Nostalgia",
+    "DESCRIPTIONS": [
+      "The first #yAttack or #ySkill you play each turn is put on top of your #ydraw pile."
+    ]
+  },
+  "Sts2Port:PrepTime": {
+    "NAME": "Prep Time",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain #b",
+      " #yVigor."
+    ]
+  },
+  "Sts2Port:RollingBoulder": {
+    "NAME": "Rolling Boulder",
+    "DESCRIPTIONS": [
+      "At the start of your turn, deal #b",
+      " damage to ALL enemies, then increase this damage by #b5."
+    ]
+  },
+  "Sts2Port:Stratagem": {
+    "NAME": "Stratagem",
+    "DESCRIPTIONS": [
+      "Whenever your #ydraw pile is shuffled, choose #b",
+      " card(s) to put into your #yhand."
+    ]
+  },
+  "Sts2Port:TheGambit": {
+    "NAME": "The Gambit",
+    "DESCRIPTIONS": [
+      "If you take unblocked attack damage this combat, die immediately."
+    ]
+  },
+  "Sts2Port:Vigor": {
+    "NAME": "Vigor",
+    "DESCRIPTIONS": [
+      "Your next #yAttack deals #b",
+      " additional damage."
+    ]
+  },
+  "Sts2Port:NextTurnReturn": {
+    "NAME": "Next Turn Return",
+    "DESCRIPTIONS": [
+      "At the start of your next turn, return this card to your hand."
+    ]
+  },
+  "FreeAttackPower": {
+    "NAME": "Free Attack",
+    "DESCRIPTIONS": [
+      "Your next #yAttack costs #b0 ."
+    ]
+  },
+  "Sts2Port:Stunned": {
+    "NAME": "Stunned",
+    "DESCRIPTIONS": [
+      "This enemy is stunned and will skip its next ",
+      " turn(s)."
+    ]
+  }
+}

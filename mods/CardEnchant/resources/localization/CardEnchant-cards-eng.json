@@ -1,0 +1,31 @@
+{
+  "CardEnchant:BladeOfInk": {
+    "NAME": "Blade of Ink",
+    "DESCRIPTION": "Add !M! Shivs into your hand. NL Those Shivs are enchanted: Inky 1."
+  },
+  "CardEnchant:Break": {
+    "NAME": "Break",
+    "DESCRIPTION": "Deal !D! damage. NL Apply !M! Vulnerable."
+  },
+  "CardEnchant:Suppress": {
+    "NAME": "Suppress",
+    "DESCRIPTION": "Innate. NL Deal !D! damage. NL Apply !M! Weak."
+  },
+  "CardEnchant:Quadcast": {
+    "NAME": "Quadcast",
+    "DESCRIPTION": "Evoke your rightmost Orb !M! times."
+  },
+  "CardEnchant:Cataclysm": {
+    "NAME": "Cataclysm",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies !M! times. NL Enter Wrath."
+  },
+  "CardEnchant:Serenity": {
+    "NAME": "Serenity",
+    "DESCRIPTION": "Gain !B! Block. NL Gain 1 Restful. NL Enter Calm.",
+    "UPGRADE_DESCRIPTION": "Retain. NL Gain !B! Block. NL Gain 1 Restful. NL Enter Calm."
+  },
+  "CardEnchant:Maul": {
+    "NAME": "Maul",
+    "DESCRIPTION": "Deal !D! damage twice. NL Increase the damage of ALL Maul cards by !M! this combat."
+  }
+}

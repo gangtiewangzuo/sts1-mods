@@ -1,0 +1,122 @@
+{
+  "CardEnchant:BeautifulBracelet": {
+    "NAME": "Beautiful Bracelet",
+    "FLAVOR": "Every charm on it remembers a journey.",
+    "DESCRIPTIONS": [
+      "Upon pickup, enchant 4 random cards in your deck: Swift 2."
+    ]
+  },
+  "CardEnchant:ElectricShrymp": {
+    "NAME": "Electric Shrymp",
+    "FLAVOR": "It is still crackling.",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose a Skill and enchant it: Imbued 1."
+    ]
+  },
+  "CardEnchant:FresnelLens": {
+    "NAME": "Fresnel Lens",
+    "FLAVOR": "Through it, sturdy things look even sturdier.",
+    "DESCRIPTIONS": [
+      "Whenever you add a card with Block to your deck, enchant it: Nimble 2."
+    ]
+  },
+  "CardEnchant:Glitter": {
+    "NAME": "Glitter",
+    "FLAVOR": "Shiny things are always tempting.",
+    "DESCRIPTIONS": [
+      "All future card rewards are enchanted: Glam 1."
+    ]
+  },
+  "CardEnchant:GnarledHammer": {
+    "NAME": "Gnarled Hammer",
+    "FLAVOR": "Where it strikes, edges sharpen.",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose up to 3 Attacks in your deck and enchant them: Sharp 3."
+    ]
+  },
+  "CardEnchant:Kifuda": {
+    "NAME": "Kifuda",
+    "FLAVOR": "A wooden charm covered in runes.",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose up to 3 cards in your deck and enchant them: Adroit 3."
+    ]
+  },
+  "CardEnchant:NutritiousSoup": {
+    "NAME": "Nutritious Soup",
+    "FLAVOR": "Hot, hearty and heartwarming.",
+    "DESCRIPTIONS": [
+      "Upon pickup, enchant all Strikes in your deck: Tezcatara's Ember 1."
+    ]
+  },
+  "CardEnchant:PaelsClaw": {
+    "NAME": "Pael's Claw",
+    "FLAVOR": "A claw left behind by Pael, still gooey.",
+    "DESCRIPTIONS": [
+      "Upon pickup, enchant all Defends in your deck: Goopy 1."
+    ]
+  },
+  "CardEnchant:PaelsGrowth": {
+    "NAME": "Pael's Growth",
+    "FLAVOR": "The details of this relic will be revealed in the future...",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose a card in your deck and enchant it: Clone 4. NL At a Rest Site, you can choose Clone: duplicate all cards with Clone once."
+    ]
+  },
+  "CardEnchant:PunchDagger": {
+    "NAME": "Punch Dagger",
+    "FLAVOR": "Every blow lands heavier than the last.",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose an Attack and enchant it: Momentum 5."
+    ]
+  },
+  "CardEnchant:RoyalStamp": {
+    "NAME": "Royal Stamp",
+    "FLAVOR": "Stamped with it, a card gains royal pomp.",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose an Attack or Skill in your deck and enchant it: Royally Approved 1."
+    ]
+  },
+  "CardEnchant:SilkenTress": {
+    "NAME": "Silken Tress",
+    "FLAVOR": "Magic still clings to the strands.",
+    "DESCRIPTIONS": [
+      "Upon pickup, lose all Gold. Enchant all cards in your first card reward: Glam 1.",
+      "Already enchanted your first card reward."
+    ]
+  },
+  "CardEnchant:TriBoomerang": {
+    "NAME": "Tri-Boomerang",
+    "FLAVOR": "It always comes back with blood on its mind.",
+    "DESCRIPTIONS": [
+      "Choose 3 Attacks in your deck and enchant them: Instinct 1."
+    ]
+  },
+  "CardEnchant:WingCharm": {
+    "NAME": "Wing Charm",
+    "FLAVOR": "Light enough to make you feel like flying.",
+    "DESCRIPTIONS": [
+      "In each card reward, one random card is enchanted: Swift 1."
+    ]
+  },
+  "CardEnchant:ForgottenSoul": {
+    "NAME": "Forgotten Soul",
+    "FLAVOR": "The grudge of the forgotten still seeks release.",
+    "DESCRIPTIONS": [
+      "Whenever you Exhaust a card, deal 1 damage to a random enemy."
+    ]
+  },
+  "CardEnchant:ArchaicTooth": {
+    "NAME": "Archaic Tooth",
+    "FLAVOR": "Details for this relic will be revealed in the future...",
+    "DESCRIPTIONS": [
+      "Upon pickup, Transform the first starter card in your deck into its ancient version: Bash into Break, Neutralize into Suppress, Dualcast into Quadcast, Eruption into Cataclysm, Vigilance into Serenity. Upgrades and Enchantments are kept."
+    ]
+  },
+  "CardEnchant:Claws": {
+    "NAME": "Claws",
+    "FLAVOR": "Details for this relic will be revealed in the future...",
+    "DESCRIPTIONS": [
+      "Upon pickup, Transform up to 6 cards into Maul. Upgrades and compatible Enchantments are kept."
+    ]
+  }
+}

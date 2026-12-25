@@ -1,0 +1,122 @@
+{
+  "CardEnchant:BeautifulBracelet": {
+    "NAME": "华美手镯",
+    "FLAVOR": "每一颗坠饰都记录着一段旅程。",
+    "DESCRIPTIONS": [
+      "拾起时，为你的牌组中随机 4 张牌附魔：迅速 2。"
+    ]
+  },
+  "CardEnchant:ElectricShrymp": {
+    "NAME": "放电异虾",
+    "FLAVOR": "它还在噼啪作响。",
+    "DESCRIPTIONS": [
+      "拾起时，选择一张技能牌，为其附魔：注能 1。"
+    ]
+  },
+  "CardEnchant:FresnelLens": {
+    "NAME": "菲涅耳透镜",
+    "FLAVOR": "透过它，一切坚固之物都显得更加坚固。",
+    "DESCRIPTIONS": [
+      "每当你将一张带有格挡的牌加入牌组时，为其附魔：灵巧 2。"
+    ]
+  },
+  "CardEnchant:Glitter": {
+    "NAME": "亮片",
+    "FLAVOR": "闪闪发光的东西总是格外诱人。",
+    "DESCRIPTIONS": [
+      "之后的所有卡牌奖励都会附魔：华彩 1。"
+    ]
+  },
+  "CardEnchant:GnarledHammer": {
+    "NAME": "扭曲锤子",
+    "FLAVOR": "敲打之处，锋芒毕露。",
+    "DESCRIPTIONS": [
+      "拾起时，从牌组中选择至多 3 张攻击牌，为其附魔：锋利 3。"
+    ]
+  },
+  "CardEnchant:Kifuda": {
+    "NAME": "木札",
+    "FLAVOR": "刻满符文的木牌，握在手中令人安心。",
+    "DESCRIPTIONS": [
+      "拾起时，从牌组中选择至多 3 张牌，为其附魔：伶俐 3。"
+    ]
+  },
+  "CardEnchant:NutritiousSoup": {
+    "NAME": "营养汤",
+    "FLAVOR": "热气腾腾，暖彻心扉。",
+    "DESCRIPTIONS": [
+      "拾起时，为牌组中所有「打击」附魔：特兹卡塔拉的余烬 1。"
+    ]
+  },
+  "CardEnchant:PaelsClaw": {
+    "NAME": "佩尔之爪",
+    "FLAVOR": "佩尔遗落的一截爪子，仍带着黏糊的触感。",
+    "DESCRIPTIONS": [
+      "拾起时，为牌组中所有「防御」附魔：黏糊 1。"
+    ]
+  },
+  "CardEnchant:PaelsGrowth": {
+    "NAME": "佩尔的增生组织",
+    "FLAVOR": "这个遗物的细节将在未来揭晓……",
+    "DESCRIPTIONS": [
+      "拾起时，从牌组中选择一张牌，为其附魔：克隆 4。 NL 在营火处可以选择「克隆」：将所有带有克隆附魔的牌复制一次。"
+    ]
+  },
+  "CardEnchant:PunchDagger": {
+    "NAME": "拳刃",
+    "FLAVOR": "每一击都比上一击更沉重。",
+    "DESCRIPTIONS": [
+      "拾起时，选择一张攻击牌，为其附魔：动量 5。"
+    ]
+  },
+  "CardEnchant:RoyalStamp": {
+    "NAME": "王室印章",
+    "FLAVOR": "盖上它，这张牌便有了王室的排场。",
+    "DESCRIPTIONS": [
+      "拾起时，从牌组中选择一张攻击牌或技能牌，为其附魔：王室认证 1。"
+    ]
+  },
+  "CardEnchant:SilkenTress": {
+    "NAME": "华美发束",
+    "FLAVOR": "发丝间缠绕着尚未散去的魔法。",
+    "DESCRIPTIONS": [
+      "拾起时，失去所有金币。你的第一次卡牌奖励中的所有牌都会附魔：华彩 1。",
+      "已为第一次卡牌奖励附魔。"
+    ]
+  },
+  "CardEnchant:TriBoomerang": {
+    "NAME": "三刃回旋镖",
+    "FLAVOR": "掷出之后，它总会带着杀意回来。",
+    "DESCRIPTIONS": [
+      "从牌组中选择 3 张攻击牌，为其附魔：本能 1。"
+    ]
+  },
+  "CardEnchant:WingCharm": {
+    "NAME": "羽翼护符",
+    "FLAVOR": "轻盈得仿佛能让人飞起来。",
+    "DESCRIPTIONS": [
+      "每次卡牌奖励中，随机一张牌会附魔：迅速 1。"
+    ]
+  },
+  "CardEnchant:ForgottenSoul": {
+    "NAME": "遗忘之魂",
+    "FLAVOR": "被遗忘者的执念，仍在寻找宣泄的出口。",
+    "DESCRIPTIONS": [
+      "每当你消耗一张牌，随机对一名敌人造成 1 点伤害。"
+    ]
+  },
+  "CardEnchant:ArchaicTooth": {
+    "NAME": "古老牙齿",
+    "FLAVOR": "这个遗物的细节将在未来揭晓……",
+    "DESCRIPTIONS": [
+      "拾起时，将牌组中第一张初始牌变化为先古版本：痛击变为破击，中和变为压制，双重释放变为四重释放，暴怒变为浩劫，警惕变为宁静。保留升级与附魔。"
+    ]
+  },
+  "CardEnchant:Claws": {
+    "NAME": "利爪",
+    "FLAVOR": "这个遗物的细节将在未来揭晓……",
+    "DESCRIPTIONS": [
+      "拾起时，将至多 6 张牌变化为「撕咬」。保留升级与可兼容的附魔。"
+    ]
+  }
+}

@@ -1,0 +1,961 @@
+{
+  "Sts2Port:Gorget": {
+    "NAME": "Gorget",
+    "FLAVOR": "Protect the neck first, worry about the rest later.",
+    "DESCRIPTIONS": [
+      "At the start of each combat, gain 4 Plating."
+    ]
+  },
+  "Sts2Port:FestivePopper": {
+    "NAME": "Festive Popper",
+    "FLAVOR": "Pop! A surprise for your enemies.",
+    "DESCRIPTIONS": [
+      "At the start of each combat, deal 9 damage to ALL enemies."
+    ]
+  },
+  "Sts2Port:Pendulum": {
+    "NAME": "Pendulum",
+    "FLAVOR": "Tick, tock, tick.",
+    "DESCRIPTIONS": [
+      "Every 3 turns, draw 1 card."
+    ]
+  },
+  "Sts2Port:TuningFork": {
+    "NAME": "Tuning Fork",
+    "FLAVOR": "Every resonance builds up strength.",
+    "DESCRIPTIONS": [
+      "Every time you play 10 Skills, gain 7 Block."
+    ]
+  },
+  "Sts2Port:TinyMailbox": {
+    "NAME": "Tiny Mailbox",
+    "FLAVOR": "There is always a surprise addressed to you.",
+    "DESCRIPTIONS": [
+      "Whenever you Rest, procure 2 random Potions."
+    ]
+  },
+  "Sts2Port:DemonTongue": {
+    "NAME": "Demon Tongue",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "The first time you lose HP on your turn each turn, heal HP equal to the amount lost."
+    ]
+  },
+  "Sts2Port:RuinedHelmet": {
+    "NAME": "Ruined Helmet",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "The first time you gain Strength each combat, double the amount gained."
+    ]
+  },
+  "Sts2Port:HelicalDart": {
+    "NAME": "Helical Dart",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Whenever you play a Shiv, gain 1 Dexterity this turn."
+    ]
+  },
+  "Sts2Port:PowerCell": {
+    "NAME": "Power Cell",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the start of each combat, add 2 zero-cost cards from your draw pile into your hand."
+    ]
+  },
+  "Sts2Port:Metronome": {
+    "NAME": "Metronome",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "The first time you Channel 7 Orbs each combat, deal 30 damage to ALL enemies."
+    ]
+  },
+  "Sts2Port:AmethystAubergine": {
+    "NAME": "Amethyst Aubergine",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Enemies drop 15 additional Gold."
+    ]
+  },
+  "Sts2Port:BeatingRemnant": {
+    "NAME": "Beating Remnant",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "You cannot lose more than 20 HP in a single turn."
+    ]
+  },
+  "Sts2Port:Bellows": {
+    "NAME": "Bellows",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "The first hand you draw each combat is Upgraded."
+    ]
+  },
+  "Sts2Port:BeltBuckle": {
+    "NAME": "Belt Buckle",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "While you have no Potions, you have 2 additional Dexterity."
+    ]
+  },
+  "Sts2Port:BookOfFiveRings": {
+    "NAME": "Book of Five Rings",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Every 5 cards you add to your deck, heal 20 HP."
+    ]
+  },
+  "Sts2Port:BowlerHat": {
+    "NAME": "Bowler Hat",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Gain 25% additional Gold."
+    ]
+  },
+  "Sts2Port:Bread": {
+    "NAME": "Bread",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the start of your first turn, lose 2 Energy. At the start of all other turns, gain 1 Energy."
+    ]
+  },
+  "Sts2Port:BurningSticks": {
+    "NAME": "Burning Sticks",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "The first time each combat you Exhaust a Skill, add a copy of it into your hand."
+    ]
+  },
+  "Sts2Port:Candelabra": {
+    "NAME": "Candelabra",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the start of your 2nd turn, gain 2 Energy."
+    ]
+  },
+  "Sts2Port:Chandelier": {
+    "NAME": "Chandelier",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the start of your 3rd turn, gain 3 Energy."
+    ]
+  },
+  "Sts2Port:DingyRug": {
+    "NAME": "Dingy Rug",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Card rewards can now contain Colorless cards."
+    ]
+  },
+  "Sts2Port:DragonFruit": {
+    "NAME": "Dragon Fruit",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Whenever you gain Gold, raise your Max HP by 1."
+    ]
+  },
+  "Sts2Port:GamePiece": {
+    "NAME": "Game Piece",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Whenever you play a Power, draw 1 card."
+    ]
+  },
+  "Sts2Port:GhostSeed": {
+    "NAME": "Ghost Seed",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Strikes and Defends gain Ethereal."
+    ]
+  },
+  "Sts2Port:IntimidatingHelmet": {
+    "NAME": "Intimidating Helmet",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Whenever you play a card that costs 2 or more, gain 4 Block."
+    ]
+  },
+  "Sts2Port:JossPaper": {
+    "NAME": "Joss Paper",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Every 5 times you Exhaust a card, draw 1 card."
+    ]
+  },
+  "Sts2Port:Kusarigama": {
+    "NAME": "Kusarigama",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Every time you play 3 Attacks in a single turn, deal 6 damage to a random enemy."
+    ]
+  },
+  "Sts2Port:LastingCandy": {
+    "NAME": "Lasting Candy",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Every other combat, your card rewards gain an additional Power."
+    ]
+  },
+  "Sts2Port:LavaLamp": {
+    "NAME": "Lava Lamp",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the end of combat, Upgrade all card rewards if you took no damage."
+    ]
+  },
+  "Sts2Port:LoomingFruit": {
+    "NAME": "Looming Fruit",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Upon pickup, raise your Max HP by 31."
+    ]
+  },
+  "Sts2Port:LuckyFysh": {
+    "NAME": "Lucky Fysh",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Whenever you add a card to your deck, gain 15 Gold."
+    ]
+  },
+  "Sts2Port:MiniatureCannon": {
+    "NAME": "Miniature Cannon",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Upgraded Attacks deal 3 additional damage."
+    ]
+  },
+  "Sts2Port:MiniatureTent": {
+    "NAME": "Miniature Tent",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "You may choose any number of options at Rest Sites."
+    ]
+  },
+  "Sts2Port:MysticLighter": {
+    "NAME": "Mystic Lighter",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Enchanted Attacks deal 9 additional damage."
+    ]
+  },
+  "Sts2Port:ParryingShield": {
+    "NAME": "Parrying Shield",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "If you end a turn with at least 10 Block, deal 6 damage to a random enemy."
+    ]
+  },
+  "Sts2Port:Permafrost": {
+    "NAME": "Permafrost",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "The first time you play a Power each combat, gain 7 Block."
+    ]
+  },
+  "Sts2Port:PetrifiedToad": {
+    "NAME": "Petrified Toad",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the start of each combat, procure a Potion-Shaped Rock."
+    ]
+  },
+  "Sts2Port:Planisphere": {
+    "NAME": "Planisphere",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Whenever you enter a ? room, heal 5 HP."
+    ]
+  },
+  "Sts2Port:RainbowRing": {
+    "NAME": "Rainbow Ring",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "The first time you play an Attack, Skill, and Power each turn, gain 1 Strength and 1 Dexterity."
+    ]
+  },
+  "Sts2Port:RazorTooth": {
+    "NAME": "Razor Tooth",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Every time you play an Attack or Skill, Upgrade it for the remainder of combat."
+    ]
+  },
+  "Sts2Port:ReptileTrinket": {
+    "NAME": "Reptile Trinket",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Whenever you use a potion, gain 3 Strength this turn."
+    ]
+  },
+  "Sts2Port:RingingTriangle": {
+    "NAME": "Ringing Triangle",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Retain your hand on the first turn of combat."
+    ]
+  },
+  "Sts2Port:RippleBasin": {
+    "NAME": "Ripple Basin",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "If you did not play any Attacks during your turn, gain 4 Block."
+    ]
+  },
+  "Sts2Port:ScreamingFlagon": {
+    "NAME": "Screaming Flagon",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "If you end your turn with no cards in your hand, deal 20 damage to ALL enemies."
+    ]
+  },
+  "Sts2Port:SparklingRouge": {
+    "NAME": "Sparkling Rouge",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the start of your 3rd turn, gain 1 Strength and 1 Dexterity."
+    ]
+  },
+  "Sts2Port:StoneCracker": {
+    "NAME": "Stone Cracker",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the start of each combat, Upgrade 2 random cards in your draw pile for the rest of combat."
+    ]
+  },
+  "Sts2Port:SturdyClamp": {
+    "NAME": "Sturdy Clamp",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Up to 10 Block persists across turns."
+    ]
+  },
+  "Sts2Port:UnsettlingLamp": {
+    "NAME": "Unsettling Lamp",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Each combat, the first time you play a card that Debuffs an enemy, double its effect."
+    ]
+  },
+  "Sts2Port:Vambrace": {
+    "NAME": "Vambrace",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "The first time you gain Block from a card each combat, double the amount gained."
+    ]
+  },
+  "Sts2Port:VenerableTeaSet": {
+    "NAME": "Venerable Tea Set",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Whenever you enter a Rest Site, start the next combat with 2 additional Energy."
+    ]
+  },
+  "Sts2Port:VeryHotCocoa": {
+    "NAME": "Very Hot Cocoa",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Start each combat with 4 additional Energy."
+    ]
+  },
+  "Sts2Port:VexingPuzzlebox": {
+    "NAME": "Vexing Puzzlebox",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "At the start of each combat, add a random card into your hand. It's free to play this turn."
+    ]
+  },
+  "Sts2Port:WhiteStar": {
+    "NAME": "White Star",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "Elites drop an additional Rare card reward."
+    ]
+  },
+  "Sts2Port:AlchemicalCoffer": {
+    "NAME": "Alchemical Coffer",
+    "DESCRIPTIONS": [
+      "Upon pickup, gain 4 potion slots filled with random Potions."
+    ]
+  },
+  "Sts2Port:ArcaneScroll": {
+    "NAME": "Arcane Scroll",
+    "DESCRIPTIONS": [
+      "Upon pickup, obtain a random Rare Card to add to your Deck."
+    ]
+  },
+  "Sts2Port:BigMushroom": {
+    "NAME": "Big Mushroom",
+    "DESCRIPTIONS": [
+      "Upon pickup, raise your Max HP by 20. At the start of each combat, draw 2 fewer cards."
+    ]
+  },
+  "Sts2Port:BingBong": {
+    "NAME": "Bing Bong",
+    "DESCRIPTIONS": [
+      "Whenever you add a card to your Deck, add one additional copy."
+    ]
+  },
+  "Sts2Port:BloodSoakedRose": {
+    "NAME": "Blood-Soaked Rose",
+    "DESCRIPTIONS": [
+      "Upon pickup, add 1 Enthralled to your Deck. Gain 1 Energy at the start of each turn."
+    ]
+  },
+  "Sts2Port:ChosenCheese": {
+    "NAME": "The Chosen Cheese",
+    "DESCRIPTIONS": [
+      "At the end of combat, gain 1 Max HP."
+    ]
+  },
+  "Sts2Port:CursedPearl": {
+    "NAME": "Cursed Pearl",
+    "DESCRIPTIONS": [
+      "Upon pickup, receive Greed. Gain 333 Gold."
+    ]
+  },
+  "Sts2Port:DowsingRod": {
+    "NAME": "Dowsing Rod",
+    "DESCRIPTIONS": [
+      "Upon pickup, add 1 Dowsing to your Deck."
+    ]
+  },
+  "Sts2Port:FishingRod": {
+    "NAME": "Fishing Rod",
+    "DESCRIPTIONS": [
+      "Every 3 normal combats, Upgrade a random card in your Deck."
+    ]
+  },
+  "Sts2Port:FragrantMushroom": {
+    "NAME": "Fragrant Mushroom",
+    "DESCRIPTIONS": [
+      "Upon pickup, lose 15 HP and Upgrade 2 random cards."
+    ]
+  },
+  "Sts2Port:GoldenPearl": {
+    "NAME": "Golden Pearl",
+    "DESCRIPTIONS": [
+      "Upon pickup, gain 150 Gold."
+    ]
+  },
+  "Sts2Port:JewelryBox": {
+    "NAME": "Jewelry Box",
+    "DESCRIPTIONS": [
+      "Upon pickup, add 1 Apotheosis to your Deck."
+    ]
+  },
+  "Sts2Port:LargeCapsule": {
+    "NAME": "Large Capsule",
+    "DESCRIPTIONS": [
+      "Upon pickup, obtain 2 random Relics. Add an additional Strike and Defend to your Deck."
+    ]
+  },
+  "Sts2Port:LeafyPoultice": {
+    "NAME": "Leafy Poultice",
+    "DESCRIPTIONS": [
+      "Upon pickup, Transform 1 of your Strikes and 1 of your Defends and lose 12 Max HP."
+    ]
+  },
+  "Sts2Port:NeowsSacrifice": {
+    "NAME": "Neow's Sacrifice",
+    "DESCRIPTIONS": [
+      "Upon pickup, procure 1 Ambergris and add 1 Guilty to your Deck."
+    ]
+  },
+  "Sts2Port:NeowsTalisman": {
+    "NAME": "Neow's Talisman",
+    "DESCRIPTIONS": [
+      "Upon pickup, Upgrade 1 of your Strikes and 1 of your Defends."
+    ]
+  },
+  "Sts2Port:NeowsTorment": {
+    "NAME": "Neow's Torment",
+    "DESCRIPTIONS": [
+      "Upon pickup, add 1 Neow's Fury to your Deck."
+    ]
+  },
+  "Sts2Port:NutritiousOyster": {
+    "NAME": "Nutritious Oyster",
+    "DESCRIPTIONS": [
+      "Upon pickup, raise your Max HP by 11."
+    ]
+  },
+  "Sts2Port:PaelsHorn": {
+    "NAME": "Pael's Horn",
+    "DESCRIPTIONS": [
+      "Upon pickup, add 2 Relax to your Deck."
+    ]
+  },
+  "Sts2Port:PhialHolster": {
+    "NAME": "Phial Holster",
+    "DESCRIPTIONS": [
+      "Upon pickup, gain 1 potion slot and procure 2 random Potions."
+    ]
+  },
+  "Sts2Port:Pomander": {
+    "NAME": "Pomander",
+    "DESCRIPTIONS": [
+      "Upon pickup, Upgrade a card."
+    ]
+  },
+  "Sts2Port:PrecariousShears": {
+    "NAME": "Precarious Shears",
+    "DESCRIPTIONS": [
+      "Upon pickup, remove 2 cards from your Deck and lose 16 HP."
+    ]
+  },
+  "Sts2Port:PreciseScissors": {
+    "NAME": "Precise Scissors",
+    "DESCRIPTIONS": [
+      "Upon pickup, remove 1 card from your Deck."
+    ]
+  },
+  "Sts2Port:PreservedFog": {
+    "NAME": "Preserved Fog",
+    "DESCRIPTIONS": [
+      "Upon pickup, remove 3 cards from your Deck. Add Folly to your Deck."
+    ]
+  },
+  "Sts2Port:SereTalon": {
+    "NAME": "Sere Talon",
+    "DESCRIPTIONS": [
+      "Upon pickup, lose 9 Max HP. Add 3 Wishes to your Deck."
+    ]
+  },
+  "Sts2Port:SignetRing": {
+    "NAME": "Signet Ring",
+    "DESCRIPTIONS": [
+      "Upon pickup, gain 888 Gold."
+    ]
+  },
+  "Sts2Port:SmallCapsule": {
+    "NAME": "Small Capsule",
+    "DESCRIPTIONS": [
+      "Upon pickup, obtain a random Relic."
+    ]
+  },
+  "Sts2Port:Storybook": {
+    "NAME": "Storybook",
+    "DESCRIPTIONS": [
+      "Upon pickup, add 1 Brightest Flame to your Deck."
+    ]
+  },
+  "Sts2Port:TanxsWhistle": {
+    "NAME": "Tanx's Whistle",
+    "DESCRIPTIONS": [
+      "Upon pickup, add 1 Whistle to your Deck."
+    ]
+  },
+  "Sts2Port:YummyCookie": {
+    "NAME": "Yummy Cookie",
+    "DESCRIPTIONS": [
+      "Upon pickup, Upgrade 4 cards."
+    ]
+  },
+  "Sts2Port:SandCastle": {
+    "NAME": "Sand Castle",
+    "DESCRIPTIONS": [
+      "Upon pickup, Upgrade 6 random cards."
+    ]
+  },
+  "Sts2Port:NewLeaf": {
+    "NAME": "New Leaf",
+    "DESCRIPTIONS": [
+      "Upon pickup, Transform 1 card."
+    ]
+  },
+  "Sts2Port:BlessedAntler": {
+    "NAME": "Blessed Antler",
+    "DESCRIPTIONS": [
+      "Gain 1 Energy at the start of each turn. At the start of each combat, shuffle 3 Dazed into your Draw Pile."
+    ]
+  },
+  "Sts2Port:BoomingConch": {
+    "NAME": "Booming Conch",
+    "DESCRIPTIONS": [
+      "At the start of Elite combats, draw 2 additional cards and gain 1 Energy."
+    ]
+  },
+  "Sts2Port:BrilliantScarf": {
+    "NAME": "Brilliant Scarf",
+    "DESCRIPTIONS": [
+      "The 5th card you play from your hand each turn is free."
+    ]
+  },
+  "Sts2Port:Crossbow": {
+    "NAME": "Crossbow",
+    "DESCRIPTIONS": [
+      "At the start of your turn, add a random Attack into your Hand. It's free to play this turn."
+    ]
+  },
+  "Sts2Port:DiamondDiadem": {
+    "NAME": "Diamond Diadem",
+    "DESCRIPTIONS": [
+      "Start combat with 20 Block. Your Block is not removed at the start of your 2nd turn."
+    ]
+  },
+  "Sts2Port:Fiddle": {
+    "NAME": "Fiddle",
+    "DESCRIPTIONS": [
+      "At the start of each turn, draw 2 additional cards. You may not draw cards during your turn."
+    ]
+  },
+  "Sts2Port:IronClub": {
+    "NAME": "Iron Club",
+    "DESCRIPTIONS": [
+      "Every 4 cards you play, draw 1 card."
+    ]
+  },
+  "Sts2Port:JeweledMask": {
+    "NAME": "Jeweled Mask",
+    "DESCRIPTIONS": [
+      "At the start of each combat, put a random Power from your Draw Pile into your Hand. It's free to play this combat."
+    ]
+  },
+  "Sts2Port:PaelsBlood": {
+    "NAME": "Pael's Blood",
+    "DESCRIPTIONS": [
+      "At the start of your turn, draw 1 additional card."
+    ]
+  },
+  "Sts2Port:PaelsFlesh": {
+    "NAME": "Pael's Flesh",
+    "DESCRIPTIONS": [
+      "Gain an additional 1 Energy at the start of your 3rd turn, and every turn after that."
+    ]
+  },
+  "Sts2Port:PaelsLegion": {
+    "NAME": "Pael's Legion",
+    "DESCRIPTIONS": [
+      "Doubles Block gained from a card, then goes to sleep for 2 turns."
+    ]
+  },
+  "Sts2Port:PaelsTears": {
+    "NAME": "Pael's Tears",
+    "DESCRIPTIONS": [
+      "If you end your turn with unspent Energy, gain an additional 2 Energy next turn."
+    ]
+  },
+  "Sts2Port:PollinousCore": {
+    "NAME": "Pollinous Core",
+    "DESCRIPTIONS": [
+      "Every 4 turns, draw 2 additional cards."
+    ]
+  },
+  "Sts2Port:RadiantPearl": {
+    "NAME": "Radiant Pearl",
+    "DESCRIPTIONS": [
+      "At the start of each combat, add 1 Luminesce into your Hand."
+    ]
+  },
+  "Sts2Port:RingOfTheDrake": {
+    "NAME": "Ring of the Drake",
+    "DESCRIPTIONS": [
+      "During the first 3 turns, draw 2 additional cards each turn."
+    ]
+  },
+  "Sts2Port:InfusedCore": {
+    "NAME": "Infused Core",
+    "DESCRIPTIONS": [
+      "At the start of your 1st turn, channel 3 Lightning. Lightning passive and evoke are increased by 1."
+    ]
+  },
+  "Sts2Port:Sai": {
+    "NAME": "Sai",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain 7 Block."
+    ]
+  },
+  "Sts2Port:SealOfGold": {
+    "NAME": "Seal of Gold",
+    "DESCRIPTIONS": [
+      "At the start of your turn, spend 3 Gold to gain 1 Energy."
+    ]
+  },
+  "Sts2Port:SpikedGauntlets": {
+    "NAME": "Spiked Gauntlets",
+    "DESCRIPTIONS": [
+      "Gain 1 Energy at the start of each turn. Powers cost 1 more."
+    ]
+  },
+  "Sts2Port:DaughterOfTheWind": {
+    "NAME": "Daughter of the Wind",
+    "DESCRIPTIONS": [
+      "Whenever you play an Attack, gain 1 Block."
+    ]
+  },
+  "Sts2Port:EmberTea": {
+    "NAME": "Ember Tea",
+    "DESCRIPTIONS": [
+      "At the start of the next 5 combats, gain 2 Strength."
+    ]
+  },
+  "Sts2Port:BoneTea": {
+    "NAME": "Bone Tea",
+    "DESCRIPTIONS": [
+      "At the start of the next combat, Upgrade your starting hand."
+    ]
+  },
+  "Sts2Port:TeaOfDiscourtesy": {
+    "NAME": "Tea of Discourtesy",
+    "DESCRIPTIONS": [
+      "At the start of the next combat, shuffle 2 Dazed into your Draw Pile."
+    ]
+  },
+  "Sts2Port:SwordOfJade": {
+    "NAME": "Sword of Jade",
+    "DESCRIPTIONS": [
+      "Start each combat with 3 Strength."
+    ]
+  },
+  "Sts2Port:SwordOfStone": {
+    "NAME": "Sword of Stone",
+    "DESCRIPTIONS": [
+      "Transforms into a powerful Relic after defeating 5 Elites."
+    ]
+  },
+  "Sts2Port:HistoryCourse": {
+    "NAME": "History Course",
+    "DESCRIPTIONS": [
+      "At the start of your turn, play a copy of your last played Attack."
+    ]
+  },
+  "Sts2Port:ToastyMittens": {
+    "NAME": "Toasty Mittens",
+    "DESCRIPTIONS": [
+      "At the start of your turn, Exhaust 1 card from your Hand and gain 1 Strength."
+    ]
+  },
+  "Sts2Port:WhisperingEarring": {
+    "NAME": "Whispering Earring",
+    "DESCRIPTIONS": [
+      "Gain 1 Energy at the start of each turn. Vakuu plays your first turn for you."
+    ]
+  },
+  "Sts2Port:FakeMerchantsRug": {
+    "NAME": "The Merchant's Rug???",
+    "DESCRIPTIONS": [
+      "Poor imitation. Does nothing."
+    ]
+  },
+  "Sts2Port:FakeVenerableTeaSet": {
+    "NAME": "Venerable Tea Set???",
+    "DESCRIPTIONS": [
+      "Whenever you enter a Rest Site, start the next combat with an additional 1 Energy."
+    ]
+  },
+  "Sts2Port:LostWisp": {
+    "NAME": "Lost Wisp",
+    "DESCRIPTIONS": [
+      "Whenever you play a Power, deal 8 damage to ALL enemies."
+    ]
+  },
+  "Sts2Port:MrStruggles": {
+    "NAME": "Mr. Struggles",
+    "DESCRIPTIONS": [
+      "At the start of your turn, deal damage equal to the turn number to ALL enemies."
+    ]
+  },
+  "Sts2Port:RoyalPoison": {
+    "NAME": "Royal Poison",
+    "DESCRIPTIONS": [
+      "At the start of each combat, lose 4 HP."
+    ]
+  },
+  "Sts2Port:WongoCustomerAppreciationBadge": {
+    "NAME": "Wongo Customer Appreciation Badge",
+    "DESCRIPTIONS": [
+      "Does nothing."
+    ]
+  },
+  "Sts2Port:WongosMysteryTicket": {
+    "NAME": "Wongo's Mystery Ticket",
+    "DESCRIPTIONS": [
+      "Receive 3 random Relics after 5 combats."
+    ]
+  },
+  "Sts2Port:LavaRock": {
+    "NAME": "Lava Rock",
+    "DESCRIPTIONS": [
+      "The Act 1 Boss drops 2 Relics."
+    ]
+  },
+  "Sts2Port:LostCoffer": {
+    "NAME": "Lost Coffer",
+    "DESCRIPTIONS": [
+      "Upon pickup, gain 1 card reward and procure 1 random potion."
+    ]
+  },
+  "Sts2Port:GlassEye": {
+    "NAME": "Glass Eye",
+    "DESCRIPTIONS": [
+      "Upon pickup, obtain 2 Common cards, 2 Uncommon cards, and 1 Rare card."
+    ]
+  },
+  "Sts2Port:Kaleidoscope": {
+    "NAME": "Kaleidoscope",
+    "DESCRIPTIONS": [
+      "Upon pickup, obtain 2 card rewards from other characters."
+    ]
+  },
+  "Sts2Port:HeftyTablet": {
+    "NAME": "Hefty Tablet",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose 1 of 3 Rare cards to add to your Deck, and add 1 Injury to your Deck."
+    ]
+  },
+  "Sts2Port:LeadPaperweight": {
+    "NAME": "Lead Paperweight",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose 1 of 2 Colorless cards to add to your Deck."
+    ]
+  },
+  "Sts2Port:DustyTome": {
+    "NAME": "Dusty Tome",
+    "DESCRIPTIONS": [
+      "Upon pickup, obtain an Ancient Card."
+    ]
+  },
+  "Sts2Port:PaelsEye": {
+    "NAME": "Pael's Eye",
+    "DESCRIPTIONS": [
+      "The first time each combat you end your turn without playing cards, Exhaust your Hand, and take an extra turn."
+    ]
+  },
+  "Sts2Port:PaelsTooth": {
+    "NAME": "Pael's Tooth",
+    "DESCRIPTIONS": [
+      "Upon pickup, remove 5 upgradable cards from your Deck. After each combat, randomly add 1 back Upgraded."
+    ]
+  },
+  "Sts2Port:NeowsBones": {
+    "NAME": "Neow's Bones",
+    "DESCRIPTIONS": [
+      "Upon pickup, gain 2 random Neow Relics. Add 1 random Curse to your Deck."
+    ]
+  },
+  "Sts2Port:BiiigHug": {
+    "NAME": "Biiig Hug",
+    "DESCRIPTIONS": [
+      "Upon pickup, remove 4 cards from your Deck. Whenever you shuffle your Draw Pile, add a Soot into your Draw Pile."
+    ]
+  },
+  "Sts2Port:ChoicesParadox": {
+    "NAME": "Choices Paradox",
+    "DESCRIPTIONS": [
+      "At the start of each combat, add 1 of 5 random cards into your Hand. Add Retain to the chosen card."
+    ]
+  },
+  "Sts2Port:DelicateFrond": {
+    "NAME": "Delicate Frond",
+    "DESCRIPTIONS": [
+      "At the start of each combat, fill all empty potion slots with random Potions."
+    ]
+  },
+  "Sts2Port:DistinguishedCape": {
+    "NAME": "Distinguished Cape",
+    "DESCRIPTIONS": [
+      "Upon pickup, add 2 random Curses and 3 Apparitions to your Deck."
+    ]
+  },
+  "Sts2Port:FurCoat": {
+    "NAME": "Fur Coat",
+    "DESCRIPTIONS": [
+      "Upon pickup, mark 8 random combats. Enemies in those rooms have 1 HP."
+    ]
+  },
+  "Sts2Port:GoldenCompass": {
+    "NAME": "Golden Compass",
+    "DESCRIPTIONS": [
+      "Upon pickup, replace the Act 2 Map with a single special path."
+    ]
+  },
+  "Sts2Port:LordsParasol": {
+    "NAME": "Lord's Parasol",
+    "DESCRIPTIONS": [
+      "When you encounter the Merchant, immediately obtain EVERYTHING he sells."
+    ]
+  },
+  "Sts2Port:MeatCleaver": {
+    "NAME": "Meat Cleaver",
+    "DESCRIPTIONS": [
+      "You may Cook at Rest Sites."
+    ]
+  },
+  "Sts2Port:MusicBox": {
+    "NAME": "Music Box",
+    "DESCRIPTIONS": [
+      "Create an Ethereal copy of the first Attack you play each turn."
+    ]
+  },
+  "Sts2Port:PaelsWing": {
+    "NAME": "Pael's Wing",
+    "DESCRIPTIONS": [
+      "You may sacrifice card rewards to Pael: click the Sacrifice button on the card reward screen (converting a card reward with Singing Bowl also counts). Every 2 sacrifices, obtain a Relic."
+    ]
+  },
+  "Sts2Port:PrismaticGem": {
+    "NAME": "Prismatic Gem",
+    "DESCRIPTIONS": [
+      "Gain 1 Energy at the start of each turn. Card rewards now contain cards from other colors."
+    ]
+  },
+  "Sts2Port:PumpkinCandle": {
+    "NAME": "Pumpkin Candle",
+    "DESCRIPTIONS": [
+      "Gain 1 Energy at the start of each turn. Extinguishes after 5 combats. Can be Kindled at Rest Sites."
+    ]
+  },
+  "Sts2Port:ScrollBoxes": {
+    "NAME": "Scroll Boxes",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose 1 of 2 packs of cards to add to your Deck."
+    ]
+  },
+  "Sts2Port:SilverCrucible": {
+    "NAME": "Silver Crucible",
+    "DESCRIPTIONS": [
+      "The first 3 card rewards you see are Upgraded. The first Treasure Chest you open is empty."
+    ]
+  },
+  "Sts2Port:StoneHumidifier": {
+    "NAME": "Stone Humidifier",
+    "DESCRIPTIONS": [
+      "Whenever you Rest at a Rest Site, raise your Max HP by 5."
+    ]
+  },
+  "Sts2Port:ThrowingAxe": {
+    "NAME": "Throwing Axe",
+    "DESCRIPTIONS": [
+      "The first card you play each combat is played an extra time."
+    ]
+  },
+  "Sts2Port:TouchOfOrobas": {
+    "NAME": "Touch of Orobas",
+    "DESCRIPTIONS": [
+      "Upon pickup, replace your starter Relic with an Ancient version."
+    ]
+  },
+  "Sts2Port:ToyBox": {
+    "NAME": "Toy Box",
+    "DESCRIPTIONS": [
+      "Upon pickup, obtain 5 Wax Relics. Every 3 combats, your left-most Wax Relic will melt away."
+    ]
+  },
+  "Sts2Port:WarHammer": {
+    "NAME": "War Hammer",
+    "DESCRIPTIONS": [
+      "Whenever you kill an Elite, Upgrade 4 random cards."
+    ]
+  },
+  "Sts2Port:WingedBoots": {
+    "NAME": "Winged Boots",
+    "DESCRIPTIONS": [
+      "You may ignore paths when choosing the next rooms to travel to 3 times."
+    ]
+  },
+  "Sts2Port:Byrdpip": {
+    "NAME": "Byrdpip",
+    "DESCRIPTIONS": [
+      "Upon pickup, gain the card Byrd Swoop. A Byrdpip will accompany you in battles."
+    ]
+  }
+}

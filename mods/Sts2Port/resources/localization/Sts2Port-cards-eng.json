@@ -1,0 +1,692 @@
+{
+  "Sts2Port:AshenStrike": {
+    "NAME": "Ashen Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Deals !M! additional damage for each card in your Exhaust Pile."
+  },
+  "Sts2Port:BloodWall": {
+    "NAME": "Blood Wall",
+    "DESCRIPTION": "Lose 2 HP. NL Gain !B! Block."
+  },
+  "Sts2Port:Breakthrough": {
+    "NAME": "Breakthrough",
+    "DESCRIPTION": "Lose 1 HP. NL Deal !D! damage to ALL enemies."
+  },
+  "Sts2Port:Bully": {
+    "NAME": "Bully",
+    "DESCRIPTION": "Deal !D! damage. NL Deals !M! additional damage for each Vulnerable on the enemy."
+  },
+  "Sts2Port:Cinder": {
+    "NAME": "Cinder",
+    "DESCRIPTION": "Deal !D! damage. NL Exhaust 1 card at random."
+  },
+  "Sts2Port:MoltenFist": {
+    "NAME": "Molten Fist",
+    "DESCRIPTION": "Deal !D! damage. NL Double the enemy's Vulnerable. NL Exhaust."
+  },
+  "Sts2Port:DrumOfBattle": {
+    "NAME": "Drum of Battle",
+    "DESCRIPTION": "Draw 2 cards. NL When this card is Exhausted, gain !M! Energy."
+  },
+  "Sts2Port:EvilEye": {
+    "NAME": "Evil Eye",
+    "DESCRIPTION": "Gain !B! Block. NL Gain another !B! Block if you have Exhausted a card this turn."
+  },
+  "Sts2Port:Taunt": {
+    "NAME": "Taunt",
+    "DESCRIPTION": "Gain !B! Block. NL Apply !M! Vulnerable."
+  },
+  "Sts2Port:Aggression": {
+    "NAME": "Aggression",
+    "DESCRIPTION": "At the start of your turn, put a random Attack from your Discard Pile into your hand and Upgrade it.",
+    "UPGRADE_DESCRIPTION": "Innate. NL At the start of your turn, put a random Attack from your Discard Pile into your hand and Upgrade it."
+  },
+  "Sts2Port:StoneArmor": {
+    "NAME": "Stone Armor",
+    "DESCRIPTION": "Gain !M! Plating."
+  },
+  "Sts2Port:Vicious": {
+    "NAME": "Vicious",
+    "DESCRIPTION": "Whenever you apply Vulnerable, draw !M! card(s)."
+  },
+  "Sts2Port:PrimalForce": {
+    "NAME": "Primal Force",
+    "DESCRIPTION": "Transform all Attacks in your hand into Giant Rock.",
+    "UPGRADE_DESCRIPTION": "Transform all Attacks in your hand into Giant Rock+."
+  },
+  "Sts2Port:SetupStrike": {
+    "NAME": "Setup Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Gain !M! Strength this turn."
+  },
+  "Sts2Port:GiantRock": {
+    "NAME": "Giant Rock",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "Sts2Port:Brand": {
+    "NAME": "Brand",
+    "DESCRIPTION": "Lose 1 HP. NL Exhaust 1 card. NL Gain !M! Strength."
+  },
+  "Sts2Port:Cascade": {
+    "NAME": "Cascade",
+    "DESCRIPTION": "Play the top X cards of your draw pile.",
+    "UPGRADE_DESCRIPTION": "Play the top X+1 cards of your draw pile."
+  },
+  "Sts2Port:Colossus": {
+    "NAME": "Colossus",
+    "DESCRIPTION": "Gain !B! Block. NL You receive 50% less damage from Vulnerable enemies this turn."
+  },
+  "Sts2Port:Conflagration": {
+    "NAME": "Conflagration",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies !M! time."
+  },
+  "Sts2Port:CrimsonMantle": {
+    "NAME": "Crimson Mantle",
+    "DESCRIPTION": "At the start of your turn, lose 1 HP and gain !M! Block."
+  },
+  "Sts2Port:Cruelty": {
+    "NAME": "Cruelty",
+    "DESCRIPTION": "Vulnerable enemies take an additional !M! % damage."
+  },
+  "Sts2Port:Dismantle": {
+    "NAME": "Dismantle",
+    "DESCRIPTION": "Deal !D! damage. NL If the enemy is Vulnerable, hits twice."
+  },
+  "Sts2Port:Dominate": {
+    "NAME": "Dominate",
+    "DESCRIPTION": "Apply !M! Vulnerable. NL Gain 1 Strength for each Vulnerable on the enemy."
+  },
+  "Sts2Port:ExpectAFight": {
+    "NAME": "Expect a Fight",
+    "DESCRIPTION": "Gain !B! Block. NL Gain !M! additional Block for each point of Strength."
+  },
+  "Sts2Port:FightMe": {
+    "NAME": "Fight Me!",
+    "DESCRIPTION": "Deal !D! damage twice. NL Gain !M! Strength. NL The enemy gains 1 Strength."
+  },
+  "Sts2Port:ForgottenRitual": {
+    "NAME": "Forgotten Ritual",
+    "DESCRIPTION": "Gain !M! Energy."
+  },
+  "Sts2Port:Hellraiser": {
+    "NAME": "Hellraiser",
+    "DESCRIPTION": "Whenever you draw a card containing “Strike”, it is played against a random enemy."
+  },
+  "Sts2Port:HowlFromBeyond": {
+    "NAME": "Howl from Beyond",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL At the end of your turn, if this card is in your exhaust pile, play it. Exhaust."
+  },
+  "Sts2Port:Inferno": {
+    "NAME": "Inferno",
+    "DESCRIPTION": "At the start of your turn, lose 1 HP. NL Whenever you lose HP on your turn, deal !M! damage to ALL enemies."
+  },
+  "Sts2Port:Juggling": {
+    "NAME": "Juggling",
+    "DESCRIPTION": "The third Attack you play each turn is copied into your hand.",
+    "UPGRADE_DESCRIPTION": "Innate. NL The third Attack you play each turn is copied into your hand."
+  },
+  "Sts2Port:Mangle": {
+    "NAME": "Mangle",
+    "DESCRIPTION": "Deal !D! damage. NL Enemy loses !M! Strength this turn."
+  },
+  "Sts2Port:Midnight": {
+    "NAME": "Midnight",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "Sts2Port:NotYet": {
+    "NAME": "Not Yet",
+    "DESCRIPTION": "Heal !M! HP."
+  },
+  "Sts2Port:OneTwoPunch": {
+    "NAME": "One-Two Punch",
+    "DESCRIPTION": "This turn, your next 1 played an extra time."
+  },
+  "Sts2Port:PactsEnd": {
+    "NAME": "Pact's End",
+    "DESCRIPTION": "If you have !M! or more card in your Exhaust Pile, NL deal !D! damage to ALL enemies."
+  },
+  "Sts2Port:Pillage": {
+    "NAME": "Pillage",
+    "DESCRIPTION": "Deal !D! damage. NL Draw cards until you draw a non-Attack card."
+  },
+  "Sts2Port:Pyre": {
+    "NAME": "Pyre",
+    "DESCRIPTION": "Gain !M! Energy at the start of each turn."
+  },
+  "Sts2Port:Spite": {
+    "NAME": "Spite",
+    "DESCRIPTION": "Deal !D! damage. NL If you lost HP this turn, NL hits !M! times."
+  },
+  "Sts2Port:Stampede": {
+    "NAME": "Stampede",
+    "DESCRIPTION": "At the end of your turn, !M! random Attack in your Hand is played against a random enemy."
+  },
+  "Sts2Port:Stoke": {
+    "NAME": "Stoke",
+    "DESCRIPTION": "Exhaust all cards in your hand. NL For each card Exhausted, add a random card into your hand.",
+    "UPGRADE_DESCRIPTION": "Exhaust all cards in your hand. NL For each card Exhausted, add a random upgraded card into your hand."
+  },
+  "Sts2Port:Stomp": {
+    "NAME": "Stomp",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Costs 1 less for each Attack played this turn."
+  },
+  "Sts2Port:TearAsunder": {
+    "NAME": "Tear Asunder",
+    "DESCRIPTION": "Deal !D! damage. NL Hits an additional time for each time you lost HP this combat."
+  },
+  "Sts2Port:Thrash": {
+    "NAME": "Thrash",
+    "DESCRIPTION": "Deal !D! damage twice. NL Exhaust a random Attack in your Hand and add its damage to this card."
+  },
+  "Sts2Port:Tremble": {
+    "NAME": "Tremble",
+    "DESCRIPTION": "Apply !M! Vulnerable."
+  },
+  "Sts2Port:Unmovable": {
+    "NAME": "Unmovable",
+    "DESCRIPTION": "The first time you gain Block from a card each turn, double the amount gained."
+  },
+  "Sts2Port:Unrelenting": {
+    "NAME": "Unrelenting",
+    "DESCRIPTION": "Deal !D! damage. NL The next Attack you play costs 0 ."
+  },
+  "Sts2Port:Abrasive": {
+    "NAME": "Abrasive",
+    "DESCRIPTION": "Gain 1 Dexterity. NL Gain !M! Thorns."
+  },
+  "Sts2Port:Accelerant": {
+    "NAME": "Accelerant",
+    "DESCRIPTION": "Poison is triggered !M! additional time."
+  },
+  "Sts2Port:Anticipate": {
+    "NAME": "Anticipate",
+    "DESCRIPTION": "Gain !M! Dexterity this turn."
+  },
+  "Sts2Port:Assassinate": {
+    "NAME": "Assassinate",
+    "DESCRIPTION": "Deal !D! damage. NL Apply !M! Vulnerable."
+  },
+  "Sts2Port:BubbleBubble": {
+    "NAME": "Bubble Bubble",
+    "DESCRIPTION": "If the enemy has Poison, apply !M! Poison."
+  },
+  "Sts2Port:CorrosiveWave": {
+    "NAME": "Corrosive Wave",
+    "DESCRIPTION": "Whenever you draw a card this turn, apply !M! Poison to ALL enemies."
+  },
+  "Sts2Port:EchoingSlash": {
+    "NAME": "Echoing Slash",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Repeat this effect for each enemy killed."
+  },
+  "Sts2Port:Expose": {
+    "NAME": "Expose",
+    "DESCRIPTION": "Remove all Artifact and Block from the enemy. NL Apply !M! Vulnerable."
+  },
+  "Sts2Port:FanOfKnives": {
+    "NAME": "Fan of Knives",
+    "DESCRIPTION": "Shivs now hit ALL enemies. NL Add !M! Shivs into your Hand."
+  },
+  "Sts2Port:FlickFlack": {
+    "NAME": "Flick-Flack",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies."
+  },
+  "Sts2Port:Sidestep": {
+    "NAME": "Sidestep",
+    "DESCRIPTION": "Next turn, gain !M! Energy."
+  },
+  "Sts2Port:HandTrick": {
+    "NAME": "Hand Trick",
+    "DESCRIPTION": "Gain !B! Block. NL Add Sly to a Skill in your Hand this turn."
+  },
+  "Sts2Port:Haze": {
+    "NAME": "Haze",
+    "DESCRIPTION": "Apply !M! Poison and 1 Weak to ALL enemies.",
+    "UPGRADE_DESCRIPTION": "Apply !M! Poison and 2 Weak to ALL enemies."
+  },
+  "Sts2Port:HiddenDaggers": {
+    "NAME": "Hidden Daggers",
+    "DESCRIPTION": "Discard 2 cards. NL Add 2 Shivs into your hand.",
+    "UPGRADE_DESCRIPTION": "Discard 2 cards. NL Add 2 Shiv+ into your hand."
+  },
+  "Sts2Port:KnifeTrap": {
+    "NAME": "Knife Trap",
+    "DESCRIPTION": "Play all Shivs in your exhaust pile against an enemy.",
+    "UPGRADE_DESCRIPTION": "Upgrade and play all Shivs in your exhaust pile against an enemy."
+  },
+  "Sts2Port:LeadingStrike": {
+    "NAME": "Leading Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Add 2 Shiv into your Hand."
+  },
+  "Sts2Port:MasterPlanner": {
+    "NAME": "Master Planner",
+    "DESCRIPTION": "When you play a Skill, it gains Sly."
+  },
+  "Sts2Port:MementoMori": {
+    "NAME": "Memento Mori",
+    "DESCRIPTION": "Deal !D! damage. NL Deals !M! additional damage for each card discarded this turn."
+  },
+  "Sts2Port:Mirage": {
+    "NAME": "Mirage",
+    "DESCRIPTION": "Gain Block equal to the total Poison on ALL enemies. Exhaust.",
+    "UPGRADE_DESCRIPTION": "Gain Block equal to the total Poison on ALL enemies."
+  },
+  "Sts2Port:Murder": {
+    "NAME": "Murder",
+    "DESCRIPTION": "Deal !D! damage. NL Deals 1 additional damage for each card drawn this combat."
+  },
+  "Sts2Port:Outbreak": {
+    "NAME": "Outbreak",
+    "DESCRIPTION": "Apply !M! Poison to ALL enemies. NL Poison triggers immediately."
+  },
+  "Sts2Port:PhantomBlades": {
+    "NAME": "Phantom Blades",
+    "DESCRIPTION": "Shivs gain Retain. NL The first Shiv you play each turn deals !M! additional damage."
+  },
+  "Sts2Port:Pinpoint": {
+    "NAME": "Pinpoint",
+    "DESCRIPTION": "Deal !D! damage. NL Costs 1 less for each Skill played this turn."
+  },
+  "Sts2Port:Pounce": {
+    "NAME": "Pounce",
+    "DESCRIPTION": "Deal !D! damage. NL The next Skill you play costs 0 ."
+  },
+  "Sts2Port:PreciseCut": {
+    "NAME": "Precise Cut",
+    "DESCRIPTION": "Deal !D! damage. NL Deals 2 less damage for each card in your hand."
+  },
+  "Sts2Port:Ricochet": {
+    "NAME": "Ricochet",
+    "DESCRIPTION": "Deal !D! damage to a random enemy !M! times."
+  },
+  "Sts2Port:SerpentForm": {
+    "NAME": "Serpent Form",
+    "DESCRIPTION": "Whenever you play a card, deal !M! damage to a random enemy."
+  },
+  "Sts2Port:ShadowStep": {
+    "NAME": "Shadow Step",
+    "DESCRIPTION": "Discard your Hand. NL Next turn, Attacks deal double damage."
+  },
+  "Sts2Port:Shadowmeld": {
+    "NAME": "Shadowmeld",
+    "DESCRIPTION": "Double your Block gain this turn."
+  },
+  "Sts2Port:Snakebite": {
+    "NAME": "Snakebite",
+    "DESCRIPTION": "Retain. NL Apply !M! Poison."
+  },
+  "Sts2Port:Speedster": {
+    "NAME": "Speedster",
+    "DESCRIPTION": "Whenever you draw a card during your turn, deal !M! damage to ALL enemies.",
+    "UPGRADE_DESCRIPTION": "Innate. NL Whenever you draw a card during your turn, deal !M! damage to ALL enemies."
+  },
+  "Sts2Port:Strangle": {
+    "NAME": "Strangle",
+    "DESCRIPTION": "Deal !D! damage. NL Whenever you play a card this turn, the enemy loses !M! HP."
+  },
+  "Sts2Port:TheHunt": {
+    "NAME": "The Hunt",
+    "DESCRIPTION": "Deal !D! damage. NL Fatal: gain an extra card reward. Exhaust."
+  },
+  "Sts2Port:Tracking": {
+    "NAME": "Tracking",
+    "DESCRIPTION": "Weak enemies take 50% more damage from Attacks."
+  },
+  "Sts2Port:Untouchable": {
+    "NAME": "Untouchable",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "Sts2Port:UpMySleeve": {
+    "NAME": "Up My Sleeve",
+    "DESCRIPTION": "Add !M! Shiv into your Hand. NL Reduce this card's cost by 1."
+  },
+  "Sts2Port:AdaptiveStrike": {
+    "NAME": "Adaptive Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Add a 0-cost copy of this card into your discard pile."
+  },
+  "Sts2Port:BoostAway": {
+    "NAME": "Boost Away",
+    "DESCRIPTION": "Gain !B! Block. NL Add a Dazed into your Discard Pile."
+  },
+  "Sts2Port:BulkUp": {
+    "NAME": "Bulk Up",
+    "DESCRIPTION": "Lose 1 Orb Slot. NL Gain !M! Strength. NL Gain !M! Dexterity."
+  },
+  "Sts2Port:Compact": {
+    "NAME": "Compact",
+    "DESCRIPTION": "Gain !B! Block. NL Transform all Status cards in your Hand into Fuel."
+  },
+  "Sts2Port:ConsumingShadow": {
+    "NAME": "Consuming Shadow",
+    "DESCRIPTION": "Channel !M! Dark. NL At the end of your turn, Evoke your leftmost Orb."
+  },
+  "Sts2Port:Coolant": {
+    "NAME": "Coolant",
+    "DESCRIPTION": "At the start of your turn, gain !M! Block for each unique Orb you have."
+  },
+  "Sts2Port:Feral": {
+    "NAME": "Feral",
+    "DESCRIPTION": "The first 0-cost Attack you play each turn is returned to your hand."
+  },
+  "Sts2Port:FightThrough": {
+    "NAME": "Fight Through",
+    "DESCRIPTION": "Gain !B! Block. NL Add 2 Wounds into your discard pile."
+  },
+  "Sts2Port:FlakCannon": {
+    "NAME": "Flak Cannon",
+    "DESCRIPTION": "Exhaust ALL your Status cards. NL Deal !D! damage to a random enemy for each card Exhausted."
+  },
+  "Sts2Port:FocusedStrike": {
+    "NAME": "Focused Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Gain !M! Focus this turn."
+  },
+  "Sts2Port:Glasswork": {
+    "NAME": "Glasswork",
+    "DESCRIPTION": "Gain !B! Block. NL Channel 1 Glass."
+  },
+  "Sts2Port:GunkUp": {
+    "NAME": "Gunk Up",
+    "DESCRIPTION": "Deal !D! damage 3 time. NL Add a Slimed into your Discard Pile."
+  },
+  "Sts2Port:Hailstorm": {
+    "NAME": "Hailstorm",
+    "DESCRIPTION": "At the end of your turn, if you have Frost, deal !M! damage to ALL enemies."
+  },
+  "Sts2Port:HelixDrill": {
+    "NAME": "Helix Drill",
+    "DESCRIPTION": "Deal !D! damage once for each Energy spent on other cards this turn."
+  },
+  "Sts2Port:Hotfix": {
+    "NAME": "Hotfix",
+    "DESCRIPTION": "Gain !M! Focus this turn. Exhaust.",
+    "UPGRADE_DESCRIPTION": "Gain !M! Focus this turn."
+  },
+  "Sts2Port:IceLance": {
+    "NAME": "Ice Lance",
+    "DESCRIPTION": "Deal !D! damage. NL Channel 3 Frost."
+  },
+  "Sts2Port:Iteration": {
+    "NAME": "Iteration",
+    "DESCRIPTION": "The first time you draw a Status each turn, draw !M! card."
+  },
+  "Sts2Port:LightningRod": {
+    "NAME": "Lightning Rod",
+    "DESCRIPTION": "Gain !B! Block. NL At the start of your next !M! turns, Channel 1 Lightning."
+  },
+  "Sts2Port:Modded": {
+    "NAME": "Modded",
+    "DESCRIPTION": "Gain 1 Orb Slot. NL Draw !M! card. Increase this card's cost by 1."
+  },
+  "Sts2Port:MomentumStrike": {
+    "NAME": "Momentum Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Reduce this card's cost to 0 ."
+  },
+  "Sts2Port:Null": {
+    "NAME": "Null",
+    "DESCRIPTION": "Deal !D! damage. NL Apply !M! Weak. NL Channel 1 Dark."
+  },
+  "Sts2Port:Refract": {
+    "NAME": "Refract",
+    "DESCRIPTION": "Deal !D! damage twice. NL Channel 2 Glass."
+  },
+  "Sts2Port:RocketPunch": {
+    "NAME": "Rocket Punch",
+    "DESCRIPTION": "Deal !D! damage. NL Draw !M! card. NL Whenever you create a Status, reduce this card's cost by 1 until played."
+  },
+  "Sts2Port:Scavenge": {
+    "NAME": "Scavenge",
+    "DESCRIPTION": "Exhaust a card. NL Next turn, gain !M! Energy."
+  },
+  "Sts2Port:ShadowShield": {
+    "NAME": "Shadow Shield",
+    "DESCRIPTION": "Gain !B! Block. NL Channel 1 Dark."
+  },
+  "Sts2Port:Shatter": {
+    "NAME": "Shatter",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Evoke all of your Orbs twice."
+  },
+  "Sts2Port:SignalBoost": {
+    "NAME": "Signal Boost",
+    "DESCRIPTION": "The next Power you play is played an additional time."
+  },
+  "Sts2Port:Smokestack": {
+    "NAME": "Smokestack",
+    "DESCRIPTION": "Whenever you create a Status, deal !M! damage to ALL enemies."
+  },
+  "Sts2Port:Spinner": {
+    "NAME": "Spinner",
+    "DESCRIPTION": "At the start of your turn, Channel 1 Glass.",
+    "UPGRADE_DESCRIPTION": "Channel 1 Glass. NL At the start of your turn, Channel 1 Glass."
+  },
+  "Sts2Port:Subroutine": {
+    "NAME": "Subroutine",
+    "DESCRIPTION": "Whenever you play a Power, gain 1 Energy."
+  },
+  "Sts2Port:Supercritical": {
+    "NAME": "Supercritical",
+    "DESCRIPTION": "Gain !M! Energy."
+  },
+  "Sts2Port:Synchronize": {
+    "NAME": "Synchronize",
+    "DESCRIPTION": "Gain !M! Focus this turn for each unique Orb you have."
+  },
+  "Sts2Port:Synthesis": {
+    "NAME": "Synthesis",
+    "DESCRIPTION": "Deal !D! damage. NL The next Power you play costs 0 ."
+  },
+  "Sts2Port:TeslaCoil": {
+    "NAME": "Tesla Coil",
+    "DESCRIPTION": "Deal !D! damage. NL Trigger all Lightning against the enemy."
+  },
+  "Sts2Port:Thunder": {
+    "NAME": "Thunder",
+    "DESCRIPTION": "Whenever you Evoke Lightning, deal !M! damage to each enemy hit."
+  },
+  "Sts2Port:TrashToTreasure": {
+    "NAME": "Trash to Treasure",
+    "DESCRIPTION": "Whenever you create a Status, Channel 1 random Orb."
+  },
+  "Sts2Port:Uproar": {
+    "NAME": "Uproar",
+    "DESCRIPTION": "Deal !D! damage twice. NL Play a random Attack from your Draw Pile."
+  },
+  "Sts2Port:Voltaic": {
+    "NAME": "Voltaic",
+    "DESCRIPTION": "Channel Lightning equal to the number of Lightning you channeled this combat. Exhaust.",
+    "UPGRADE_DESCRIPTION": "Channel Lightning equal to the number of Lightning you channeled this combat."
+  },
+  "Sts2Port:Anointed": {
+    "NAME": "Anointed",
+    "DESCRIPTION": "Put all Rare cards in your draw pile into your hand. Exhaust.",
+    "UPGRADE_DESCRIPTION": "Retain. NL Put all Rare cards in your draw pile into your hand. Exhaust."
+  },
+  "Sts2Port:Automation": {
+    "NAME": "Automation",
+    "DESCRIPTION": "Every 10 cards you draw, gain !M! Energy."
+  },
+  "Sts2Port:BeatDown": {
+    "NAME": "Beat Down",
+    "DESCRIPTION": "Play !M! random Attacks from your Discard Pile."
+  },
+  "Sts2Port:Bolas": {
+    "NAME": "Bolas",
+    "DESCRIPTION": "Deal !D! damage. NL At the start of your next turn, return this to your Hand."
+  },
+  "Sts2Port:Calamity": {
+    "NAME": "Calamity",
+    "DESCRIPTION": "Whenever you play an Attack, add a random Attack into your Hand."
+  },
+  "Sts2Port:Catastrophe": {
+    "NAME": "Catastrophe",
+    "DESCRIPTION": "Play !M! random card from your Draw Pile."
+  },
+  "Sts2Port:Entropy": {
+    "NAME": "Entropy",
+    "DESCRIPTION": "At the start of your turn, Transform !M! card in your hand.",
+    "UPGRADE_DESCRIPTION": "Innate. NL At the start of your turn, Transform !M! card in your hand."
+  },
+  "Sts2Port:EternalArmor": {
+    "NAME": "Eternal Armor",
+    "DESCRIPTION": "Gain !M! Plating."
+  },
+  "Sts2Port:Fasten": {
+    "NAME": "Fasten",
+    "DESCRIPTION": "Gain an additional !M! Block from Defend cards."
+  },
+  "Sts2Port:Fisticuffs": {
+    "NAME": "Fisticuffs",
+    "DESCRIPTION": "Deal !D! damage. NL Gain Block equal to damage dealt."
+  },
+  "Sts2Port:GoldAxe": {
+    "NAME": "Gold Axe",
+    "DESCRIPTION": "Deal damage equal to the number of cards played this combat.",
+    "UPGRADE_DESCRIPTION": "Retain. NL Deal damage equal to the number of cards played this combat."
+  },
+  "Sts2Port:HiddenGem": {
+    "NAME": "Hidden Gem",
+    "DESCRIPTION": "A random card without Replay in your Draw Pile gains Replay !M! ."
+  },
+  "Sts2Port:Jackpot": {
+    "NAME": "Jackpot",
+    "DESCRIPTION": "Deal !D! damage. NL Add 3 random 0-cost cards into your hand.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. NL Add 3 random upgraded 0-cost cards into your hand."
+  },
+  "Sts2Port:Nostalgia": {
+    "NAME": "Nostalgia",
+    "DESCRIPTION": "The first Attack or Skill you play each turn is placed on top of your Draw Pile."
+  },
+  "Sts2Port:Omnislice": {
+    "NAME": "Omnislice",
+    "DESCRIPTION": "Deal !D! damage. NL Damage ALL other enemies equal to the damage dealt."
+  },
+  "Sts2Port:PrepTime": {
+    "NAME": "Prep Time",
+    "DESCRIPTION": "At the start of your turn, gain !M! Vigor."
+  },
+  "Sts2Port:Production": {
+    "NAME": "Production",
+    "DESCRIPTION": "Gain !M! Energy."
+  },
+  "Sts2Port:Prolong": {
+    "NAME": "Prolong",
+    "DESCRIPTION": "Next turn, gain Block equal to your current Block. Exhaust.",
+    "UPGRADE_DESCRIPTION": "Next turn, gain Block equal to your current Block."
+  },
+  "Sts2Port:Prowess": {
+    "NAME": "Prowess",
+    "DESCRIPTION": "Gain !M! Strength. NL Gain !M! Dexterity."
+  },
+  "Sts2Port:Rend": {
+    "NAME": "Rend",
+    "DESCRIPTION": "Deal !D! damage. NL Deals !M! additional damage for each debuff on the enemy."
+  },
+  "Sts2Port:Restlessness": {
+    "NAME": "Restlessness",
+    "DESCRIPTION": "Retain. NL If your hand is empty, draw !M! cards and gain !M! Energy."
+  },
+  "Sts2Port:RollingBoulder": {
+    "NAME": "Rolling Boulder",
+    "DESCRIPTION": "At the start of your turn, deal !M! damage to ALL enemies and increase this damage by 5."
+  },
+  "Sts2Port:Salvo": {
+    "NAME": "Salvo",
+    "DESCRIPTION": "Deal !D! damage. NL Retain your Hand this turn."
+  },
+  "Sts2Port:Scrawl": {
+    "NAME": "Scrawl",
+    "DESCRIPTION": "Draw cards until your hand is full. Exhaust.",
+    "UPGRADE_DESCRIPTION": "Retain. NL Draw cards until your hand is full. Exhaust."
+  },
+  "Sts2Port:SeekerStrike": {
+    "NAME": "Seeker Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Choose 1 of 3 cards in your Draw Pile to add into your Hand."
+  },
+  "Sts2Port:Splash": {
+    "NAME": "Splash",
+    "DESCRIPTION": "Choose 1 of 3 Attack cards from other characters to add into your hand. It costs 0 this turn.",
+    "UPGRADE_DESCRIPTION": "Choose 1 of 3 upgraded Attack cards from other characters to add into your hand. It costs 0 this turn."
+  },
+  "Sts2Port:Stratagem": {
+    "NAME": "Stratagem",
+    "DESCRIPTION": "Whenever you shuffle your Draw Pile, choose a card from it to put into your Hand."
+  },
+  "Sts2Port:TheGambit": {
+    "NAME": "The Gambit",
+    "DESCRIPTION": "Gain !B! Block. NL If you take unblocked attack damage this combat, die."
+  },
+  "Sts2Port:ThrummingHatchet": {
+    "NAME": "Thrumming Hatchet",
+    "DESCRIPTION": "Deal !D! damage. NL At the start of your next turn, return this to your Hand."
+  },
+  "Sts2Port:UltimateDefend": {
+    "NAME": "Ultimate Defend",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "Sts2Port:UltimateStrike": {
+    "NAME": "Ultimate Strike",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "Sts2Port:Volley": {
+    "NAME": "Volley",
+    "DESCRIPTION": "Deal !D! damage to a random enemy X times."
+  },
+  "Sts2Port:Fuel": {
+    "NAME": "Fuel",
+    "DESCRIPTION": "Gain !M! Energy. Exhaust.",
+    "UPGRADE_DESCRIPTION": "Gain !M! Energy. Exhaust."
+  },
+  "Sts2Port:Soot": {
+    "NAME": "Soot",
+    "DESCRIPTION": "Unplayable."
+  },
+  "Sts2Port:Enthralled": {
+    "NAME": "Enthralled",
+    "DESCRIPTION": "If this is in your Hand, it must be played before other cards."
+  },
+  "Sts2Port:Greed": {
+    "NAME": "Greed",
+    "DESCRIPTION": "Unplayable."
+  },
+  "Sts2Port:Folly": {
+    "NAME": "Folly",
+    "DESCRIPTION": "Innate. Ethereal. Unplayable."
+  },
+  "Sts2Port:Guilty": {
+    "NAME": "Guilty",
+    "DESCRIPTION": "Unplayable. Removed from your Deck after 5 combats."
+  },
+  "Sts2Port:Dowsing": {
+    "NAME": "Dowsing",
+    "DESCRIPTION": "Unplayable. After entering 5 more ? rooms, transforms into Abundance."
+  },
+  "Sts2Port:Abundance": {
+    "NAME": "Abundance",
+    "DESCRIPTION": "Choose 1 of 3 Upgraded Powers from your class to add into your Hand. It's free to play this turn. Exhaust."
+  },
+  "Sts2Port:Relax": {
+    "NAME": "Relax",
+    "DESCRIPTION": "Gain !B! Block. Next turn, draw !M! cards and gain !M! Energy. Exhaust."
+  },
+  "Sts2Port:Wish": {
+    "NAME": "Wish",
+    "DESCRIPTION": "Put a card from your Draw Pile into your Hand. Exhaust.",
+    "UPGRADE_DESCRIPTION": "Put a card from your Draw Pile into your Hand. Exhaust. Retain."
+  },
+  "Sts2Port:Luminesce": {
+    "NAME": "Luminesce",
+    "DESCRIPTION": "Gain !M! Energy. Exhaust. Retain."
+  },
+  "Sts2Port:ByrdSwoop": {
+    "NAME": "Byrd Swoop",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "Sts2Port:NeowsFury": {
+    "NAME": "Neow's Fury",
+    "DESCRIPTION": "Deal !D! damage. Put up to !M! cards from your Discard Pile into your Hand. Exhaust."
+  },
+  "Sts2Port:BrightestFlame": {
+    "NAME": "Brightest Flame",
+    "DESCRIPTION": "Gain !M! Energy. Draw !M! cards. Lose 2 Max HP."
+  },
+  "Sts2Port:Whistle": {
+    "NAME": "Whistle",
+    "DESCRIPTION": "Deal !D! damage. Stun the enemy. Exhaust."
+  }
+}
